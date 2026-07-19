@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# install.sh (optional) — runs at the repository root during clone/setup,
-# before generate_properties.py. Use it to install the dependencies your
-# generator needs.
-
-# TODO: install your generator dependencies here.
+# install.sh (optional) — hook for installing your generator's dependencies.
+# This example generator uses only the Python standard library, so there is
+# nothing to install here; declare dependencies in requirements.txt instead.

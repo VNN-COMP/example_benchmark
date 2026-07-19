@@ -1,0 +1,4 @@
+# generate_properties.py uses only the Python standard library, so there are no
+# dependencies to install. This file exists so the platform provisions a plain,
+# fast virtualenv for generation instead of the heavy legacy baseline it falls
+# back to when no requirements.txt is present.
