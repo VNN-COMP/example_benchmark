@@ -56,6 +56,14 @@ def main() -> None:
     os.makedirs(ONNX_DIR, exist_ok=True)
     os.makedirs(VNNLIB_DIR, exist_ok=True)
 
+    # TODO: replace the example below with your benchmark's own generation. For each
+    # instance:
+    #   1. write (or reference) a network under onnx/
+    #   2. write its specification under vnnlib/
+    #   3. append (onnx_path, vnnlib_path, timeout_seconds) to `instances`
+    #
+    # Everything from here down is only an EXAMPLE: it emits 5 tiny properties against
+    # the committed nano network f(x) = ReLU(0.5 * x) so the benchmark runs end to end.
     instances = []
     for i in range(N_INSTANCES):
         # A random input box within the network's [-1, 1] domain. Y = ReLU(0.5 X) is
